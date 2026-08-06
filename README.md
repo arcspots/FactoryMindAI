@@ -4,13 +4,18 @@
 
 ### Plataforma de Manutenção Preditiva e Prescritiva com Machine Learning, RAG e LLM local
 
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Processing-150458?logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-Embeddings-yellow)
 ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-black)
 ![Qwen](https://img.shields.io/badge/Qwen_2.5-3B-615CED)
-![RAG](https://img.shields.io/badge/RAG-Semantic_Search-7C3AED)
-![Plotly](https://img.shields.io/badge/Plotly-Analytics-3F4F75?logo=plotly&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?logo=plotly&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-7C3AED)
+
 
 O **FactoryMind AI** combina dados industriais, busca por similaridade, documentos técnicos e modelos de linguagem para apoiar decisões de manutenção de forma rastreável e fundamentada.
 
