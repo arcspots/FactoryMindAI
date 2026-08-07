@@ -39,6 +39,16 @@ Mas também:
 
 ---
 
+## Demonstração em vídeo
+
+Uma demonstração completa do funcionamento do sistema está disponível no YouTube:
+
+[Assista à demonstração do FactoryMind AI](https://youtu.be/GnlZ2OLLkWU)
+
+O vídeo apresenta a inicialização da aplicação, o dashboard, o Swagger, consultas com RAG, respostas com fontes rastreáveis, analytics industriais, scripts de teste e o fallback seguro para falhas sem documentação cadastrada.
+
+---
+
 ## Principais funcionalidades
 
 - Processamento de dados industriais em CSV.
